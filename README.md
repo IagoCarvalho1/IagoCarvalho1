@@ -54,7 +54,7 @@ Sou desenvolvedor focado no ecossistema **Python**, apaixonado por resolver prob
 <!-- Lembre-se de trocar 'SEU-USUARIO-GITHUB' pelo seu username real nas duas URLs abaixo -->
 <div align="center">
   <a href="https://github.com/SEU-USUARIO-GITHUB">
-    <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO-GITHUB&layout=compact&langs_count=6&theme=tokyonight"/>
+    <img height="170em" src="https://github-readme-stats.vercel.app/api?username=IagoCarvalho1B&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+    <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IagoCarvalho1&layout=compact&langs_count=6&theme=tokyonight"/>
   </a>
 </div>
