@@ -3,9 +3,9 @@
   <!-- Banner de boas-vindas (Você pode trocar o texto depois do 'text=' na URL) -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:3B82F6&height=180&section=header&text=Olá,%20eu%20sou%20o%20Iago!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
-  <h3>Desenvolvedor Python | Backend & Automações</h3>
+  <h3>Python Developer| Backend & Automation</h3>
 
-  <!-- Badges de Contato (Troque os links pelos seus) -->
+  <!-- Contact Badges (Replace with your actual LinkedIn and Email) -->
   <p>
     <a href="mailto:iago.carvalho015@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -16,17 +16,17 @@
 
 ---
 
-### 👨‍💻 Sobre mim
+### 👨‍💻 About Me
 
-Sou desenvolvedor focado no ecossistema **Python**, apaixonado por resolver problemas reais através de código limpo, automações e integração de sistemas. Atualmente, dedico meus estudos a aprofundar os fundamentos da engenharia de software, arquitetura de dados e soluções envolvendo Inteligência Artificial.
+I am a developer focused on the **Python** ecosystem, passionate about solving real-world problems through clean code, automation, and systems integration. Currently, I am dedicating my studies to deepening my knowledge of software engineering fundamentals, data architecture, and Artificial Intelligence solutions.
 
-- 🔭 **Trabalhando atualmente com:** Integração de APIs, manipulação de dados e automações em Python.
-- 🌱 **Estudando e aprofundando:** Fundamentos de Python puro, validação de dados (Pydantic), SQL e arquitetura de agentes de IA.
-- 🎯 **Objetivo:** Construir sistemas robustos, escaláveis e bem estruturados da base ao deploy.
+- 🔭 **Currently working on:** API integrations, data manipulation, and Python automation.
+- 🌱 **Learning & deepening:** Pure Python fundamentals, data validation (Pydantic), SQL, and AI agent architecture.
+- 🎯 **Goal:** Building robust, scalable, and well-structured systems from the ground up to deployment.
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+### 🛠️ Tech Stack & Tools
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
@@ -42,14 +42,14 @@ Sou desenvolvedor focado no ecossistema **Python**, apaixonado por resolver prob
 
 ---
 
-### 🚀 Projetos em Destaque
+### 🚀 Featured Projects
 
-* **[Hefesto]** — Sistema em Python e SQL voltado para automação e reaproveitamento de conteúdo.
-* **[Finance Bot]** — Automação para controle financeiro pessoal integrada ao WhatsApp utilizando Python, Pydantic e APIs de IA.
+* **[Hefesto](https://github.com/IagoCarvalho1/hefesto)** — Python and SQL system designed for content automation and repurposing.
+* **[Finance Bot](https://github.com/IagoCarvalho1/finance-bot)** — Personal finance tracking automation integrated with WhatsApp using Python, Pydantic, and AI APIs.
 
 ---
 
-### 📊 Estatísticas no GitHub
+### 📊 GitHub Stats
 
 <!-- Lembre-se de trocar 'SEU-USUARIO-GITHUB' pelo seu username real nas duas URLs abaixo -->
 <div align="center">
