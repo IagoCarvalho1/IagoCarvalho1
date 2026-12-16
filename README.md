@@ -44,9 +44,8 @@ Sou desenvolvedor focado no ecossistema **Python**, apaixonado por resolver prob
 
 ### 🚀 Projetos em Destaque
 
-* **[Nome do Projeto 1, ex: Hefesto]** — Sistema em Python e SQL voltado para automação e reaproveitamento de conteúdo.
-* **[Nome do Projeto 2, ex: Finance Bot]** — Automação para controle financeiro pessoal integrada ao WhatsApp utilizando Python, Pydantic e APIs de IA.
-* **[Nome do Projeto 3]** — *Adicione aqui uma breve descrição de outro repositório que você tenha orgulho.*
+* **[Hefesto]** — Sistema em Python e SQL voltado para automação e reaproveitamento de conteúdo.
+* **[Finance Bot]** — Automação para controle financeiro pessoal integrada ao WhatsApp utilizando Python, Pydantic e APIs de IA.
 
 ---
 
