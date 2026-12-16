@@ -1,7 +1,7 @@
 <div align="center">
   
   <!-- Banner de boas-vindas (Você pode trocar o texto depois do 'text=' na URL) -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:3B82F6&height=180&section=header&text=Hi,%20I'm%20o%20Iago!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:3B82F6&height=180&section=header&text=Hi,%20I'm%20Iago!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
   <h3>Python Developer| Backend & Automation</h3>
 
